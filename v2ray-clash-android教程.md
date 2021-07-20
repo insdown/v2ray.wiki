@@ -2,7 +2,7 @@
 
 ***
 
-            <li>下载clash安卓软件并安装 <a href="https://idml.ml/down/clashAndroid.apk">点击下载clash 安卓</a></li></br></br>
+<li>下载clash安卓软件并安装 <a href="https://idml.ml/down/clashAndroid.apk">点击下载clash 安卓</a></li></br></br>
             <li>打开clash软件，点击 配置</li>
             <img src="https://raw.githubusercontent.com/insdown/v2ray/main/img/androidClash01.png" width="50%" /></br></br>
             <li>如果有其他配置，先全部删除，没有就不管，直接跳过进行下一步</li>
